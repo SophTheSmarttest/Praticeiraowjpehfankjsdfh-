@@ -1,0 +1,52 @@
+body {background-color: whitesmoke;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.common {
+    background-color: grey;
+    border: 5px solid black;
+    position: absolute;
+
+}
+
+.header {
+    top: 10px;
+    left: 5px;
+    right: 5px;
+    height: 100px;
+
+}
+
+.left {
+    top: 115px;
+    left: 5px;
+    bottom: 40px;
+    width: 100px;
+
+}
+
+.right {
+    top: 115px;
+    right: 5px;
+    bottom: 40px;
+    width: 100px;
+
+}
+
+
+.Body {
+    top: 115px;
+    left: 105px;
+    right: 105px;
+    bottom: 40px;
+    width: 1500px;
+
+}
+.footer {
+    bottom: 10px;
+    left: 5px;
+    right: 5px;
+    height: 100px;
+
+}
